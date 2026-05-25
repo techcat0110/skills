@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Go + Frontend Coding"
+  short_description: "Expert Go and frontend workflow for AI coding agents"
+  default_prompt: "Use $ai-coding-go-frontend to implement a Go/API or frontend change with focused tests and validation."
